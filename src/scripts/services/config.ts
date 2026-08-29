@@ -8,6 +8,7 @@ export let configService = ['$rootScope', '$bittorrent', 'notificationService', 
     var settings = {
         startup: 'default',
         refreshRate: 2000,
+        confirmTorrentDeletion: true,
         ui: {
             resizeMode: '',
             notifications: true,

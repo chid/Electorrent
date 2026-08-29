@@ -162,6 +162,10 @@ export let torrentsController = ["$rootScope", "$scope", "$timeout", "$filter", 
 
     function remove() {
         const selectedTorrents = $scope.arrayTorrents.filter(({ selected }) => selected);
+        if (selectedTorrents.length === 0) return
+        if (settings.confirmTorrentDeletion !== false && !window.confirm('Are you sure you want to delete the selected torrents?')) {
+            return
+        }
         $rootScope.$btclient.deleteTorrents(selectedTorrents);
         $scope.$apply.deleteTorrents;
     }

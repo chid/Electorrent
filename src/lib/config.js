@@ -10,6 +10,7 @@ var defaultSettings = {
     debugMode: false,
     autoRemoveTorrents: false,
     alwaysPromptUploadOptions: false,
+    confirmTorrentDeletion: true,
     ui: {
         resizeMode: 'FixedResizer',
         notifications: true,
